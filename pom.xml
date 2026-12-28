@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
         <relativePath/>
     </parent>
 
@@ -22,15 +22,15 @@
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <vaadin.version>25.3.7</vaadin.version>
+        <vaadin.version>25.4.1</vaadin.version>
         <spring-modulith.version>2.2.0</spring-modulith.version>
         <archunit.version>1.5.1</archunit.version>
-        <google-api-client.version>2.9.3</google-api-client.version>
+        <google-api-client.version>2.9.4</google-api-client.version>
         <youtube-api.version>v3-rev20261104-2.9.2</youtube-api.version>
         <!-- Pinned above the version google-api-client brings in (CVE fix) -->
         <guava.version>33.8.0-jre</guava.version>
 
-        <error-prone.version>2.53.0</error-prone.version>
+        <error-prone.version>2.54.0</error-prone.version>
         <palantir-java-format.version>2.103.0</palantir-java-format.version>
         <spotless.version>3.12.0</spotless.version>
         <checkstyle-plugin.version>3.6.0</checkstyle-plugin.version>
